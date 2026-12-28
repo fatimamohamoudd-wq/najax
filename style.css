@@ -187,3 +187,15 @@ footer p {
     }
 
 }
+
+.profile-img{
+
+width: 20px;
+height: 20px;
+border-radius: 10%;
+object-fit: cover;
+display: block;
+margin: 0 auto 15px;
+border-radius: 3px solid white;
+}
+
